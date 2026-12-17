@@ -50,6 +50,7 @@ def create_dataset(rows=1200, seed=42):
         "Churn": churn
     })
     df.to_csv("customer_churn.csv", index=False)
+    return df
     print(f"Created customer_churn.csv with {len(df)} demo records.")
 
 if __name__ == "__main__":
